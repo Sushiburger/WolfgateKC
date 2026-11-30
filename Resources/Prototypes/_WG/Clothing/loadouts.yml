@@ -1,3 +1,5 @@
+# Head
+
 - type: loadout
   id: WGLoadoutClothingHeadConductorCap
   price: 0
@@ -11,6 +13,14 @@
     head: WGClothingHeadPilotCap
 
 - type: loadout
+  id: WGLoadoutClothingHeadTacticalMaidHeadband
+  price: 0
+  equipment:
+    head: WGClothingHeadTacticalMaidHeadband
+
+# Outer
+
+- type: loadout
   id: WGLoadoutClothingSuitArmorCustom
   price: 0
   equipment:
@@ -21,3 +31,16 @@
   price: 0
   equipment:
     outerClothing: WGClothingSuitArmorLabCoat
+
+- type: loadout
+  id: WGLoadoutClothingSuitTacticalMaidApron
+  price: 0
+  equipment:
+    outerClothing: WGClothingSuitTacticalMaidApron
+
+# Uniform
+- type: loadout
+  id: WGLoadoutClothingUnderTacticalMaid
+  price: 0
+  equipment:
+    jumpsuit: WGClothingUnderTacticalMaid
