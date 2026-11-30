@@ -10,15 +10,20 @@ Clothing made for Wolfgate by contributors
 ### Prototypes
 
 - [`Resources/Prototypes/_WG/Clothing/Entities/Head.yml`](../../../Resources/Prototypes/_WG/Clothing/Entities/Head.yml)
+- [`Resources/Prototypes/_WG/Clothing/Entities/OuterClothing.yml`](../../../Resources/Prototypes/_WG/Clothing/Entities/OuterClothing.yml)
 - [`Resources/Prototypes/_WG/Clothing/loadouts.yml`](../../../Resources/Prototypes/_WG/Clothing/loadouts.yml)
 
 ### Localization
 
 - [`Resources/Locale/en-US/_WG/Clothing/head.ftl`](../../../Resources/Locale/en-US/_WG/Clothing/head.ftl)
+- [`Resources/Locale/en-US/_WG/Clothing/outerclothing.ftl`](../../../Resources/Locale/en-US/_WG/Clothing/outerclothing.ftl)
 
 ### Textures
 
 - [`Resources/Textures/_WG/Clothing/Head/conductor_cap.rsi/`](../../../Resources/Textures/_WG/Clothing/Head/conductor_cap.rsi/)
+- [`Resources/Textures/_WG/Clothing/Head/peakedcap.rsi/`](../../../Resources/Textures/_WG/Clothing/Head/peakedcap.rsi/)
+- [`Resources/Textures/_WG/Clothing/OuterClothing/armoredlabcoat.rsi/`](../../../Resources/Textures/_WG/Clothing/OuterClothing/armoredlabcoat.rsi/)
+- [`Resources/Textures/_WG/Clothing/OuterClothing/customarmorvest.rsi/`](../../../Resources/Textures/_WG/Clothing/OuterClothing/customarmorvest.rsi/)
 
 ## Non-modular edits
 
