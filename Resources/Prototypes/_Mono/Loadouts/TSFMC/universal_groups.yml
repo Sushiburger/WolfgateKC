@@ -823,7 +823,8 @@
   name: loadout-group-contractor-outerclothing
   minLimit: 1
   loadouts:
-  - TsfmcClothingOuterHardsuitM86
+  #- TsfmcClothingOuterHardsuitM86 #WOLFGATE(ArmorBalance): As per Drift, removing t2 suits from loadouts.
+  - TsfmcClothingOuterHardsuitM82c #WOLFGATE(ArmorBalance): T1 suit in loadout.
   - TsfmcClothingOuterArmorBPVestLight
   - TsfmcClothingOuterArmorBPVestMedium
   - TsfmcClothingOuterArmorWintercoat
@@ -857,7 +858,7 @@
   - WGRMCLoadoutCoatWindbreakerExpedition
   # WOLFGATE END
   fallbacks:
-  - TsfmcClothingOuterHardsuitM86
+  - TsfmcClothingOuterHardsuitM82c #WOLFGATE(ArmorBalance): As per Drift, removing t2 suits from loadouts.
 
 - type: loadoutGroup
   id: TsfmcOuterClothingInfantry

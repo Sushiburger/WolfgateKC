@@ -14,6 +14,11 @@
     outerClothing: ClothingOuterHardsuitM86
 
 - type: loadout
+  id: TsfmcClothingOuterHardsuitM82c
+  equipment:
+    outerClothing: ClothingOuterHardsuitM82c
+
+- type: loadout
   id: TsfmcClothingOuterHardsuitColonel
   equipment:
     outerClothing: ClothingOuterHardsuitNfsdSheriff
