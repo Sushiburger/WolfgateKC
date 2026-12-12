@@ -7,7 +7,12 @@
   description: The 56-N flightsuit is an EVA suit issued to TSFMC fighter pilots. It trades heavy armor plates for a shock-resistant gel layer for mobility and blast absorption.
   components:
   - type: WGBlastLiner
-  - type: WGAutoTourniquet
+  - type: WGWoundWard
+    examine: wg-armor-spec-bone-plating-examine
+    hardens:
+      InternalBleedingWound: 2
+      WGWolfmedCrushInjuryWound: 2
+      WGWolfmedDislocationWound: 2
   - type: Sprite
     sprite: _WG/Clothing/OuterClothing/Hardsuits/56n.rsi
   - type: Clothing
@@ -46,8 +51,8 @@
   - type: Item
     size: Huge
   - type: ClothingSpeedModifier
-    walkModifier: 1.1
-    sprintModifier: 1.1
+    walkModifier: 1.05
+    sprintModifier: 1.05
   - type: ShuttleBoostingPilot
     angularMultiplier: 1.1
     accelerationMultiplier: 1.1
