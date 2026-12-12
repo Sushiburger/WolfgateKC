@@ -6,9 +6,9 @@
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
-    sprite: _WG/Clothing/Head/Hardsuits/M91u.rsi
+    sprite: _WG/Clothing/Head/Hardsuits/m91u.rsi
   - type: Clothing
-    sprite: _WG/Clothing/Head/Hardsuits/M91u.rsi
+    sprite: _WG/Clothing/Head/Hardsuits/m91u.rsi
   - type: NightVision
     relayOverlay: true
     goggleEffect: true

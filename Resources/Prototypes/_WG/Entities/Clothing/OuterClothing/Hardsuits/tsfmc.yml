@@ -15,9 +15,9 @@
       WGWolfmedCrushInjuryWound: 2
       WGWolfmedDislocationWound: 2
   - type: Sprite
-    sprite: _WG/Clothing/OuterClothing/Hardsuits/M91u.rsi
+    sprite: _WG/Clothing/OuterClothing/Hardsuits/m91u.rsi
   - type: Clothing
-    sprite: _WG/Clothing/OuterClothing/Hardsuits/M91u.rsi
+    sprite: _WG/Clothing/OuterClothing/Hardsuits/m91u.rsi
   - type: PressureProtection
     highPressureMultiplier: 0.02
     lowPressureMultiplier: 1000
