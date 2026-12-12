@@ -78,7 +78,9 @@ prototypes in `_Mono` with `WOLFGATE(ArmorBalance)` markers.
 - [`Resources/Prototypes/_Mono/Entities/Clothing/OuterClothing/Hardsuits/underground.yml`](../../../Resources/Prototypes/_Mono/Entities/Clothing/OuterClothing/Hardsuits/underground.yml): grammar pass.
 - [`Resources/Prototypes/_Mono/Entities/Clothing/OuterClothing/Hardsuits/ussp.yml`](../../../Resources/Prototypes/_Mono/Entities/Clothing/OuterClothing/Hardsuits/ussp.yml): grammar pass.
 - [`Resources/Prototypes/_Mono/Loadouts/PDV/outer.yml`](../../../Resources/Prototypes/_Mono/Loadouts/PDV/outer.yml): Adding PDV SCAF to loadouts, to replace the t2 suits that were removed.
-- [`Resources/Prototypes/_Mono/Loadouts/PDV/universal_groups.yml`](../../../Resources/Prototypes/_Mono/Loadouts/PDV/universal_groups.yml): As per Drift, removing t2 suits from loadouts.
+- [`Resources/Prototypes/_Mono/Loadouts/PDV/universal_groups.yml`](../../../Resources/Prototypes/_Mono/Loadouts/PDV/universal_groups.yml)
+  - As per Drift, removing t2 suits from loadouts.
+  - PDV now spawn with SCAF.
 - [`Resources/Prototypes/_Mono/Loadouts/TSFMC/outer.yml`](../../../Resources/Prototypes/_Mono/Loadouts/TSFMC/outer.yml): Adding TSF1 as a loadout option.
 - [`Resources/Prototypes/_Mono/Loadouts/TSFMC/role_loadouts_tsfmc.yml`](../../../Resources/Prototypes/_Mono/Loadouts/TSFMC/role_loadouts_tsfmc.yml): Brigmedic outer clothing group replaces regular tsf outer clothing group.
 - [`Resources/Prototypes/_Mono/Loadouts/TSFMC/universal_groups.yml`](../../../Resources/Prototypes/_Mono/Loadouts/TSFMC/universal_groups.yml)

@@ -236,7 +236,7 @@
   - WGRMCLoadoutCoatWindbreakerExpedition
   # WOLFGATE END
   fallbacks:
-  - PDVClothingOuterArmorPDVScaf
+  - PDVClothingOuterArmorPDVScaf #WOLFGATE(ArmorBalance): PDV now spawn with SCAF.
 
 - type: loadoutGroup
   id: PDVOuterClothingVizier
