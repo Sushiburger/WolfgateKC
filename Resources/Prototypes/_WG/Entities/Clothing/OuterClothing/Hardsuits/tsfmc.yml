@@ -4,7 +4,7 @@
   parent: ClothingOuterHardsuitBaseNoPlateholder
   id: ClothingOuterHardsuit56nFlightsuit
   name: type 56-n flightsuit
-  description: placeholder
+  description: The 56-n flightsuit is an EVA suit issued to TSFMC fighter pilots. It trades heavy armor plates for a shock-resistant gel layer for mobility and blast absorption.
   components:
   - type: WGBlastLiner
   - type: WGAutoTourniquet
