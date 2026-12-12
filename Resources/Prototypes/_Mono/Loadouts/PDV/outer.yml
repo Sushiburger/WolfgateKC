@@ -13,7 +13,7 @@
   equipment:
     outerClothing: ClothingOuterArmorBPVestLightPDV
 
-#WOLFGATE(ArmorBalance): Adding PDV SCAF to loadouts, to replace the t2 suits that were removed.
+#WOLFGATE(ArmorBalance) START: Adding PDV SCAF to loadouts, to replace the t2 suits that were removed.
 - type: loadout
   id: PDVClothingOuterArmorPDVScaf
   equipment:

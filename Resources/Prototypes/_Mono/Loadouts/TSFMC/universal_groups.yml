@@ -860,7 +860,7 @@
   fallbacks:
   - TsfmcClothingOuterHardsuitM82c #WOLFGATE(ArmorBalance): As per Drift, removing t2 suits from loadouts.
 
-#WOLFGATE(ArmorBalance): Making separate group for corpsman.
+#WOLFGATE(ArmorBalance) START: Making separate group for corpsman.
 - type: loadoutGroup
   id: TsfmcBrigmedicOuterClothing
   name: loadout-group-contractor-outerclothing

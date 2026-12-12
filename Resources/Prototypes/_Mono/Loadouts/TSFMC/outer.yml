@@ -13,7 +13,7 @@
   equipment:
     outerClothing: ClothingOuterHardsuitM86
 
-#WOLFGATE(ArmorBalance): Adding TSF1 as a loadout option.
+#WOLFGATE(ArmorBalance) START: Adding TSF1 as a loadout option.
 - type: loadout
   id: TsfmcClothingOuterHardsuitM82c
   equipment:
