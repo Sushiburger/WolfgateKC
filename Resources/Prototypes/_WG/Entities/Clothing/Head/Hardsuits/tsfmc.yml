@@ -1,14 +1,14 @@
 - type: entity
   parent: [NFClothingHeadHardsuitWithLightBaseNfsd, ShowSecurityIcons]
-  id: ClothingHeadHelmetHardsuit56nFlightsuit
-  name: type 56-N flightsuit helmet
-  description: Helmet with a built-in NVD suite and respirator, part of the 56-N flightsuit.
+  id: ClothingHeadHelmetHardsuitM91uFlightsuit
+  name: TSFAC M91u flight suit helmet
+  description: A bulky, impact-resistant helmet with a wide-FOV goggle housing a standard NVG suite, a decorative respirator, and a polarized blast visor. While its specialized brethren come in shapes and sizes that let them connect to the proprietary datalinks and go beyond your average HMD, this base model arrived with ubiquity and ease of replacement. Its shell is certified to be mute bloodless psychopath-rated.
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
-    sprite: _WG/Clothing/Head/Hardsuits/56n.rsi
+    sprite: _WG/Clothing/Head/Hardsuits/M91u.rsi
   - type: Clothing
-    sprite: _WG/Clothing/Head/Hardsuits/56n.rsi
+    sprite: _WG/Clothing/Head/Hardsuits/M91u.rsi
   - type: NightVision
     relayOverlay: true
     goggleEffect: true
@@ -27,3 +27,4 @@
         Slash: 0.9
         Piercing: 0.9
         Heat: 0.9
+        Explosion: 0.9

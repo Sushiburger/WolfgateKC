@@ -2,10 +2,11 @@
 
 - type: entity
   parent: ClothingOuterHardsuitBaseNoPlateholder
-  id: ClothingOuterHardsuit56nFlightsuit
-  name: type 56-N flightsuit
-  description: The 56-N flightsuit is an EVA suit issued to TSFMC fighter pilots. It trades heavy armor plates for a shock-resistant gel layer for mobility and blast absorption.
+  id: ClothingOuterHardsuitM91uFlightsuit
+  name: TSFAC M91u flight suit
+  description: M91u is a base, universal model of a flight suit issued to the Federation's nearspace and space crew, from run-of-the-mil door gunners and loadmasters to space superiority and strategic recon pilots. While just barely more armored than a civilian hardsuit, it dabbles at preserving its user from the worst unscheduled explosive disassembly one could ever get into; and still let them maneuver to safety with auxiliary thrusters if their craft suddenly stops existing.
   components:
+  - type: WGSuitThrusters
   - type: WGBlastLiner
   - type: WGWoundWard
     examine: wg-armor-spec-bone-plating-examine
@@ -14,9 +15,9 @@
       WGWolfmedCrushInjuryWound: 2
       WGWolfmedDislocationWound: 2
   - type: Sprite
-    sprite: _WG/Clothing/OuterClothing/Hardsuits/56n.rsi
+    sprite: _WG/Clothing/OuterClothing/Hardsuits/M91u.rsi
   - type: Clothing
-    sprite: _WG/Clothing/OuterClothing/Hardsuits/56n.rsi
+    sprite: _WG/Clothing/OuterClothing/Hardsuits/M91u.rsi
   - type: PressureProtection
     highPressureMultiplier: 0.02
     lowPressureMultiplier: 1000
@@ -38,10 +39,9 @@
     damageCoefficient: 0.2
   - type: FireProtection
     reduction: 0.8
-  - type: Armor # Mono - Armor Value Changes
+  - type: Armor
     modifiers:
       coefficients:
-        # WOLFGATE(ArmorBalance): sidegrade pass.
         Blunt: 0.7
         Slash: 0.7
         Piercing: 0.65
