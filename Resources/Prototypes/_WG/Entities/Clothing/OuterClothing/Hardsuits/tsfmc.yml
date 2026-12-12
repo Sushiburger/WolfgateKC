@@ -53,6 +53,6 @@
   - type: ClothingSpeedModifier
     walkModifier: 1.05
     sprintModifier: 1.05
-  - type: ShuttleBoostingPilot
-    angularMultiplier: 1.1
-    accelerationMultiplier: 1.1
+  # - type: ShuttleBoostingPilot # Doesn't work.
+  #   angularMultiplier: 1.1
+  #   accelerationMultiplier: 1.1
