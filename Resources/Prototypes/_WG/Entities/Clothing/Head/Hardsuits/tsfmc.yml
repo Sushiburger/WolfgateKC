@@ -1,8 +1,8 @@
 - type: entity
   parent: [NFClothingHeadHardsuitWithLightBaseNfsd, ShowSecurityIcons]
   id: ClothingHeadHelmetHardsuit56nFlightsuit
-  name: type 56-n flightsuit helmet
-  description: Helmet with a built-in NVD suite, part of the 56-n flightsuit. Comes with a built in respirator.
+  name: type 56-N flightsuit helmet
+  description: Helmet with a built-in NVD suite and respirator, part of the 56-N flightsuit.
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
