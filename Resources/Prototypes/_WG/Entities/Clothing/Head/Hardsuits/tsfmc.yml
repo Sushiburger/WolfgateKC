@@ -1,8 +1,6 @@
 - type: entity
   parent: [NFClothingHeadHardsuitWithLightBaseNfsd, ShowSecurityIcons]
-  id: ClothingHeadHelmetHardsuitM91uFlightsuit
-  name: TSFAC M91u flight suit helmet
-  description: A bulky, impact-resistant helmet with a wide-FOV goggle housing a standard NVG suite, a decorative respirator, and a polarized blast visor. While its specialized brethren come in shapes and sizes that let them connect to the proprietary datalinks and go beyond your average HMD, this base model arrived with ubiquity and ease of replacement. Its shell is certified to be mute bloodless psychopath-rated.
+  id: WGClothingHeadHelmetHardsuitM91uFlightsuit
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
