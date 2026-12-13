@@ -41,9 +41,9 @@
 
 #WOLFGATE(ArmorBalance) START: Added recipes for the TSFMC flightsuit, to mirror the PDV cv53. These are not craftable by default, but can be added to a lathe via research.
 - type: latheRecipe
-  id: ClothingOuterHardsuitM91uFlightsuitTsf
+  id: WGClothingOuterHardsuitM91uFlightsuitTsf
   parent: MonoHardsuitT2Recipe
-  result: ClothingOuterHardsuitM91uFlightsuit
+  result: WGClothingOuterHardsuitM91uFlightsuit
 #WOLFGATE END
 
 - type: latheRecipe
