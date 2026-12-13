@@ -898,7 +898,7 @@
   - WGRMCLoadoutCoatWindbreakerGrey
   - WGRMCLoadoutCoatWindbreakerExpedition
   fallbacks:
-  - TsfmcClothingOuterHardsuitM82c
+  - TsfmcClothingOuterHardsuitM82b
   #WOLFGATE END
 
 - type: loadoutGroup
