@@ -63,7 +63,7 @@ def _frames(folder, meta, state):
     for d in range(dirs):
         index = d * count
         x, y = (index % columns) * w, (index // columns) * h
-        alpha = sheet.crop((x, y, x + w, y + h)).getchannel("A").getdata()
+        alpha = sheet.crop((x, y, x + w, y + h)).getchannel("A").get_flattened_data()
         masks.append({(i % w - ox, i // w - oy) for i, a in enumerate(alpha) if a})
     return masks
 
