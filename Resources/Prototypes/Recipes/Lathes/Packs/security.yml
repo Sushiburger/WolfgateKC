@@ -14,7 +14,11 @@
   - JetpackSecurity # WOLFGATE(Judges): judges can print jetpacks
   # WOLFGATE(Judges): Judge gear improvements. Craftable suits, weapons.
   - ClothingOuterHardsuitSecurity
-  -
+  - ClothingOuterHardsuitBrigmedic
+  - ClothingOuterHardsuitWarden
+  - WeaponEnergyShotgunDignity
+  - WeaponEnergyShotgun
+  # WOLFGATE END
 
 # Practice ammo/mags and practice weapons
 - type: latheRecipePack
