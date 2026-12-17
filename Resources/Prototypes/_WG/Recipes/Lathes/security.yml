@@ -1,0 +1,36 @@
+- type: latheRecipe
+  parent: MonoHardsuitT1Recipe
+  id: ClothingOuterHardsuitSecurity
+  result: ClothingOuterHardsuitSecurity
+
+- type: latheRecipe
+  parent: MonoHardsuitT1Recipe
+  id: ClothingOuterHardsuitBrigmedic
+  result: ClothingOuterHardsuitBrigmedic
+  completetime: 15
+  entities:
+    MonolithicCrystalSmall: 4
+  materials:
+    Plastitanium: 1500
+
+- type: latheRecipe
+  parent: MonoHardsuitT1Recipe
+  id: ClothingOuterHardsuitWarden
+  result: ClothingOuterHardsuitWarden
+  completetime: 15
+  entities:
+    MonolithicCrystalLarge: 1
+  materials:
+    Plastitanium: 2500
+
+- type: latheRecipe
+  id: WeaponEnergyShotgunDignity
+  result: WeaponEnergyShotgunDignity
+  entities:
+    MonolithicCrystalSmall: 2
+
+- type: latheRecipe
+  id: WeaponEnergyShotgun
+  result: WeaponEnergyShotgun
+  entities:
+    MonolithicCrystalSmall: 2

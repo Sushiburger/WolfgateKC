@@ -12,6 +12,9 @@
   - Zipties
   - JetpackBlue # WOLFGATE(Judges): judges can print jetpacks
   - JetpackSecurity # WOLFGATE(Judges): judges can print jetpacks
+  # WOLFGATE(Judges): Judge gear improvements. Craftable suits, weapons.
+  - ClothingOuterHardsuitSecurity
+  -
 
 # Practice ammo/mags and practice weapons
 - type: latheRecipePack

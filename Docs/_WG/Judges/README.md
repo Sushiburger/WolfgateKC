@@ -34,6 +34,8 @@ CASC Lightning or Hornet at the Frontier Staff Shipyard. The Roswell and Petra s
 - [`Resources/Prototypes/Loadouts/loadout_groups.yml`](../../../Resources/Prototypes/Loadouts/loadout_groups.yml)
   - judges use these groups, so they get the contractor label
   - Expanding loadout options in HeadOfSecurityHead for overseer
-- [`Resources/Prototypes/Recipes/Lathes/Packs/security.yml`](../../../Resources/Prototypes/Recipes/Lathes/Packs/security.yml): judges can print jetpacks
+- [`Resources/Prototypes/Recipes/Lathes/Packs/security.yml`](../../../Resources/Prototypes/Recipes/Lathes/Packs/security.yml)
+  - judges can print jetpacks
+  - Judge gear improvements. Craftable suits, weapons.
 
 <!-- WOLFGATE-GENERATED END -->
