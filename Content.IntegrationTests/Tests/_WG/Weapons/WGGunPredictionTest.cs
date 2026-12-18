@@ -286,6 +286,10 @@ public sealed class WGGunPredictionTest : InteractionTest
         Assert.That(copyAlive, Is.False, "orphaned predicted copy was not removed");
     }
 
+    /// <summary>
+    /// Spawns and equips WeaponEnergyGun, then sends the in-hand mode-switch event.
+    /// It confirms the server's ammo provider switches, and confirms client copy has the same prototype, not the default BulletDisabler
+    /// </summary>
     [Test]
     public async Task EnergyGunModeReplicatesProjectilePrototype()
     {
