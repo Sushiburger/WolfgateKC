@@ -77,19 +77,19 @@
           Piercing: 0.8
           Heat: 0.7
         flatReductions:
-          Heat: 5
-          Blunt: 5
-          Slash: 5
-          Piercing: 5
+          Heat: 2
+          Blunt: 2
+          Slash: 2
+          Piercing: 2
     - type: Appearance
     - type: Damageable
       damageContainer: Shield
     - type: StaticPrice
       price: 350
     - type: Battery
-      maxCharge: 90
-      startingCharge: 90
+      maxCharge: 180
+      startingCharge: 180
     - type: BatterySelfRecharger
       autoRecharge: true
-      autoRechargeRate: 3.5
+      autoRechargeRate: 7
     - type: RechargeableBlocking

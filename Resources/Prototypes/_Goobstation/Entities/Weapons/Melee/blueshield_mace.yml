@@ -31,7 +31,7 @@
       types:
         Blunt: 13
         Slash: 7
-        Heat: 5
+        Shock: 5
   # WOLFGATE END
   - type: Stunbaton
     energyPerUse: 120
