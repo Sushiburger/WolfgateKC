@@ -6,6 +6,10 @@
 - type: latheRecipe
   id: ClothingOuterHardsuitBrigmedic
   result: ClothingOuterHardsuitBrigmedic
+  categories:
+  - EVASuits
+  - CombatEva
+  - ArmorNF
   completetime: 15
   entities:
     MonolithicCrystalSmall: 2
@@ -15,6 +19,10 @@
 - type: latheRecipe
   id: ClothingOuterHardsuitWarden
   result: ClothingOuterHardsuitWarden
+  categories:
+  - EVASuits
+  - CombatEva
+  - ArmorNF
   completetime: 15
   entities:
     MonolithicCrystalLarge: 1
@@ -45,6 +53,7 @@
   id: BlueShieldShield
   result: BlueShieldShield
   categories:
+  - ArmorNF
   - Energy
   completetime: 5
   entities:
