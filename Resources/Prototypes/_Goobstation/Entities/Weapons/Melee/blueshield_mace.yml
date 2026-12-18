@@ -1,8 +1,10 @@
+#WOLFGATE(Judges): Port of Blueshield Mace for Judges.
+
 - type: entity
   name: DT-3 "Atrocity"
   parent: BaseItem
   id: BlueshieldMace
-  description: The Atrocity is an antique crowd control bludgeon the Caelestinus Marshals inherited and distributes among their Judges. Functions as a stun baton in its powered state.
+  description: An antique crowd control bludgeon the Caelestinus Marshals inherited and distributes among their Judges. Functions as a stun baton in its powered state.
   components:
   - type: Tag
     tags:
@@ -74,3 +76,5 @@
   # WOLFGATE END
   - type: StaticPrice
     price: 1000
+
+# WOLFGATE END

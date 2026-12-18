@@ -1,3 +1,5 @@
+#WOLFGATE(Judges): Port of Blueshield Shield for Judges.
+
 - type: entity
   name: greatshield
   parent: BaseItem
@@ -93,3 +95,5 @@
       autoRecharge: true
       autoRechargeRate: 7
     - type: RechargeableBlocking
+
+# WOLFGATE END
