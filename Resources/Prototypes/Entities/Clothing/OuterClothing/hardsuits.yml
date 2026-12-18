@@ -498,6 +498,8 @@
       head: ClothingHeadHelmetHardsuitWarden
       helmetcover: ClothingHeadHelmetCoverBlock
       helmetattachment: ClothingHeadHelmetAttachmentBlock
+  - type: Item #WOLFGATE(Judges): Can't lockbox Warden suit.
+    size: Ginormous #WOLFGATE(Judges): Can't lockbox Warden suit.
 
 #Captain's Hardsuit
 - type: entity
@@ -746,8 +748,8 @@
         Caustic: 0.6
         Heat: 0.55 # Goobstation
   - type: ClothingSpeedModifier
-    walkModifier: 0.85
-    sprintModifier: 0.85
+    walkModifier: 0.90
+    sprintModifier: 0.90
   - type: HeldSpeedModifier
   - type: StaminaDamageResistance # Mono - Stamres
     coefficient: 0.4
@@ -759,6 +761,8 @@
       head: ClothingHeadHelmetHardsuitSecurityRed
       helmetcover: ClothingHeadHelmetCoverBlock
       helmetattachment: ClothingHeadHelmetAttachmentBlock
+  - type: Item #WOLFGATE(Judges): Can't lockbox Overseer suit.
+    size: Ginormous #WOLFGATE(Judges): Can't lockbox Overseer suit.
 # WOLFGATE END
 
 #Luxury Mining Hardsuit

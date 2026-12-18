@@ -4,17 +4,15 @@
   result: ClothingOuterHardsuitSecurity
 
 - type: latheRecipe
-  parent: MonoHardsuitT1Recipe
   id: ClothingOuterHardsuitBrigmedic
   result: ClothingOuterHardsuitBrigmedic
   completetime: 15
   entities:
-    MonolithicCrystalSmall: 4
+    MonolithicCrystalSmall: 2
   materials:
     Plastitanium: 1500
 
 - type: latheRecipe
-  parent: MonoHardsuitT1Recipe
   id: ClothingOuterHardsuitWarden
   result: ClothingOuterHardsuitWarden
   completetime: 15
@@ -26,6 +24,9 @@
 - type: latheRecipe
   id: WeaponEnergyShotgunDignity
   result: WeaponEnergyShotgunDignity
+  categories:
+  - Weapons
+  - Energy
   completetime: 5
   entities:
     MonolithicCrystalSmall: 1
@@ -33,6 +34,9 @@
 - type: latheRecipe
   id: WeaponEnergyShotgun
   result: WeaponEnergyShotgun
+  categories:
+  - Weapons
+  - Energy
   completetime: 5
   entities:
     MonolithicCrystalSmall: 1
@@ -40,6 +44,8 @@
 - type: latheRecipe
   id: BlueShieldShield
   result: BlueShieldShield
+  categories:
+  - Energy
   completetime: 5
   entities:
     MonolithicCrystalSmall: 1
@@ -49,6 +55,8 @@
 - type: latheRecipe
   id: BlueshieldMace
   result: BlueshieldMace
+  categories:
+  - Weapons
   completetime: 5
   entities:
     MonolithicCrystalSmall: 1
