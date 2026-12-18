@@ -11,7 +11,7 @@
     sprite: _Goobstation/Objects/Weapons/Melee/blueshield_mace.rsi
     layers:
     - state: icon-off
-      map: [ "enum.ToggleVisuals.Layer" ]
+      map: [ "enum.ToggleableVisuals.Layer" ] # WOLFGATE(Judges): use the supported toggle layer key
   - type: ItemToggle
     soundActivate:
       collection: sparks
@@ -25,10 +25,14 @@
       path: /Audio/Machines/button.ogg
       params:
         variation: 0.250
+  # WOLFGATE(Judges) START: preserve the mace's impact damage while powered
   - type: ItemToggleMeleeWeapon
     activatedDamage:
       types:
+        Blunt: 13
+        Slash: 7
         Heat: 5
+  # WOLFGATE END
   - type: Stunbaton
     energyPerUse: 120
   - type: MeleeWeapon
@@ -60,11 +64,13 @@
   - type: DisarmMalus
     malus: 0.225
   - type: Appearance
+  # WOLFGATE(Judges) START: use the supported item-toggle appearance keys
   - type: GenericVisualizer
     visuals:
-      enum.ToggleVisuals.Toggled:
-        enum.ToggleVisuals.Layer:
+      enum.ToggleableVisuals.Enabled:
+        enum.ToggleableVisuals.Layer:
           True: {state: icon}
           False: {state: icon-off}
+  # WOLFGATE END
   - type: StaticPrice
     price: 1000

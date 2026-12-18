@@ -26,11 +26,27 @@
 - type: latheRecipe
   id: WeaponEnergyShotgunDignity
   result: WeaponEnergyShotgunDignity
+  completetime: 5
   entities:
-    MonolithicCrystalSmall: 2
+    MonolithicCrystalSmall: 1
 
 - type: latheRecipe
   id: WeaponEnergyShotgun
   result: WeaponEnergyShotgun
+  completetime: 5
   entities:
-    MonolithicCrystalSmall: 2
+    MonolithicCrystalSmall: 1
+
+- type: latheRecipe
+  id: BlueShieldShield
+  result: BlueShieldShield
+  completetime: 5
+  entities:
+    MonolithicCrystalSmall: 1
+
+- type: latheRecipe
+  id: BlueshieldMace
+  result: BlueshieldMace
+  completetime: 5
+  entities:
+    MonolithicCrystalSmall: 1

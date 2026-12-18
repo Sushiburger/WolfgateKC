@@ -12,10 +12,15 @@ CASC Lightning or Hornet at the Frontier Staff Shipyard. The Roswell and Petra s
 
 - [`Resources/Prototypes/_WG/Judges/loadouts.yml`](../../../Resources/Prototypes/_WG/Judges/loadouts.yml)
 - [`Resources/Prototypes/_WG/Judges/overseer_belt.yml`](../../../Resources/Prototypes/_WG/Judges/overseer_belt.yml)
+- [`Resources/Prototypes/_WG/Judges/tags.yml`](../../../Resources/Prototypes/_WG/Judges/tags.yml)
 - [`Resources/Prototypes/_WG/Judges/vouchers.yml`](../../../Resources/Prototypes/_WG/Judges/vouchers.yml)
 
 ## Non-modular edits
 
+- [`Resources/Prototypes/_Goobstation/Entities/Weapons/Melee/blueshield_mace.yml`](../../../Resources/Prototypes/_Goobstation/Entities/Weapons/Melee/blueshield_mace.yml)
+  - use the supported toggle layer key
+  - preserve the mace's impact damage while powered
+  - use the supported item-toggle appearance keys
 - [`Resources/Prototypes/_Mono/Loadouts/ColonialOutpost/security_guard.yml`](../../../Resources/Prototypes/_Mono/Loadouts/ColonialOutpost/security_guard.yml)
   - added holster to security belt options
   - additional security eyewear
