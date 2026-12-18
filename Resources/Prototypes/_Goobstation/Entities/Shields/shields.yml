@@ -1,8 +1,8 @@
 - type: entity
   name: greatshield
-  parent: [BaseItem, BaseCentcommContraband]
+  parent: BaseItem
   id: BlueShieldShield
-  description: The iconic namesake of these soldiers, the Blueshield. Known to take shots meant for high-ranking officials.
+  description: Once an iconic namesake for soldiers now lost to time. Now they see use among Caelestinus law enforcement. Known to take shots meant for high-ranking officials.
   components:
     - type: ContainerContainer
     - type: ItemToggle
