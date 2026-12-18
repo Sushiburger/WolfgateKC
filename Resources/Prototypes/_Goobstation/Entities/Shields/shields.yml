@@ -95,5 +95,6 @@
       autoRecharge: true
       autoRechargeRate: 7
     - type: RechargeableBlocking
+      chargedRechargeRate: 7
 
 # WOLFGATE END

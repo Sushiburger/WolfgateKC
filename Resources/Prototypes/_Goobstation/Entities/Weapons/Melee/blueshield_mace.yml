@@ -15,6 +15,7 @@
     - state: icon-off
       map: [ "enum.ToggleableVisuals.Layer" ] # WOLFGATE(Judges): use the supported toggle layer key
   - type: ItemToggle
+    predictable: false
     soundActivate:
       collection: sparks
       params:

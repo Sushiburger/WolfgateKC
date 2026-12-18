@@ -464,7 +464,6 @@
     blocks:
     - WGWolfmedLodgedRoundWound
     - WGWolfmedShrapnelWound
-    - WGWolfmedConcussionWound
     - WGWolfmedTendonCutWound
   - type: WGLimbLock
   - type: Sprite
