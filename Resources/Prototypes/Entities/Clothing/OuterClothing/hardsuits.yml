@@ -405,8 +405,8 @@
 - type: entity
   parent: ClothingOuterHardsuitBase
   id: ClothingOuterHardsuitBrigmedic
-  name: MP-EVA CSW-20 "Enforcer" hardsuit # WOLFGATE(Judges): Judge suit reflavoring. From Monolith upstream.
-  description: Once the suit worn by security medical personnel, now refitted for judicial use and combat of alien threats. # WOLFGATE(Judges): Judge suit reflavoring. From Monolith upstream.
+  name: MP-EVA CSW-20 "Enforcer" hardsuit # WOLFGATE(Judges): Judge suit reflavoring.
+  description: Once the suit worn by security medical personnel, now refitted for judicial use and combat of alien threats. # WOLFGATE(Judges): Judge suit reflavoring.
   components:
   # WOLFGATE(ArmorSpecialization): trauma gel, plasma reserve and steady hands.
   - type: WGWoundWard
