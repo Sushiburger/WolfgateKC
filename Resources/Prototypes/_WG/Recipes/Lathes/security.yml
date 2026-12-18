@@ -43,6 +43,8 @@
   completetime: 5
   entities:
     MonolithicCrystalSmall: 1
+  materials:
+    Plastitanium: 500
 
 - type: latheRecipe
   id: BlueshieldMace
@@ -50,3 +52,5 @@
   completetime: 5
   entities:
     MonolithicCrystalSmall: 1
+  materials:
+    Plastitanium: 500

@@ -42,7 +42,7 @@
       size: Large
     - type: UseDelay
       delay: 0.5
-    - type: ToggleableLightVisuals
+    - type: ToggleableVisuals # WOLFGATE(Judges): use the registered toggle visuals component
       spriteLayer: shield
       inhandVisuals:
         left:

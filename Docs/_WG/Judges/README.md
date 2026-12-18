@@ -17,6 +17,7 @@ CASC Lightning or Hornet at the Frontier Staff Shipyard. The Roswell and Petra s
 
 ## Non-modular edits
 
+- [`Resources/Prototypes/_Goobstation/Entities/Shields/shields.yml`](../../../Resources/Prototypes/_Goobstation/Entities/Shields/shields.yml): use the registered toggle visuals component
 - [`Resources/Prototypes/_Goobstation/Entities/Weapons/Melee/blueshield_mace.yml`](../../../Resources/Prototypes/_Goobstation/Entities/Weapons/Melee/blueshield_mace.yml)
   - use the supported toggle layer key
   - preserve the mace's impact damage while powered
