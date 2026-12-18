@@ -1,4 +1,4 @@
-#WOLFGATE(Judges): Port of Blueshield Mace for Judges.
+#WOLFGATE(Judges) START: Port of Blueshield Mace for Judges.
 
 - type: entity
   name: DT-3 "Atrocity"
@@ -27,14 +27,12 @@
       path: /Audio/Machines/button.ogg
       params:
         variation: 0.250
-  # WOLFGATE(Judges) START: preserve the mace's impact damage while powered
   - type: ItemToggleMeleeWeapon
     activatedDamage:
       types:
         Blunt: 13
         Slash: 7
         Shock: 5
-  # WOLFGATE END
   - type: Stunbaton
     energyPerUse: 120
   - type: MeleeWeapon
@@ -66,14 +64,12 @@
   - type: DisarmMalus
     malus: 0.225
   - type: Appearance
-  # WOLFGATE(Judges) START: use the supported item-toggle appearance keys
   - type: GenericVisualizer
     visuals:
       enum.ToggleableVisuals.Enabled:
         enum.ToggleableVisuals.Layer:
           True: {state: icon}
           False: {state: icon-off}
-  # WOLFGATE END
   - type: StaticPrice
     price: 1000
 

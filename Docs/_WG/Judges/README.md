@@ -17,11 +17,12 @@ CASC Lightning or Hornet at the Frontier Staff Shipyard. The Roswell and Petra s
 
 ## Non-modular edits
 
-- [`Resources/Prototypes/_Goobstation/Entities/Shields/shields.yml`](../../../Resources/Prototypes/_Goobstation/Entities/Shields/shields.yml): use the registered toggle visuals component
+- [`Resources/Prototypes/_Goobstation/Entities/Shields/shields.yml`](../../../Resources/Prototypes/_Goobstation/Entities/Shields/shields.yml)
+  - Port of Blueshield Shield for Judges.
+  - use the registered toggle visuals component
 - [`Resources/Prototypes/_Goobstation/Entities/Weapons/Melee/blueshield_mace.yml`](../../../Resources/Prototypes/_Goobstation/Entities/Weapons/Melee/blueshield_mace.yml)
+  - Port of Blueshield Mace for Judges.
   - use the supported toggle layer key
-  - preserve the mace's impact damage while powered
-  - use the supported item-toggle appearance keys
 - [`Resources/Prototypes/_Mono/Loadouts/ColonialOutpost/security_guard.yml`](../../../Resources/Prototypes/_Mono/Loadouts/ColonialOutpost/security_guard.yml)
   - added holster to security belt options
   - additional security eyewear
@@ -35,7 +36,16 @@ CASC Lightning or Hornet at the Frontier Staff Shipyard. The Roswell and Petra s
 - [`Resources/Prototypes/_NF/Loadouts/security_guard_groups.yml`](../../../Resources/Prototypes/_NF/Loadouts/security_guard_groups.yml)
   - Extra hats for judges
   - Judge mask gear
+- [`Resources/Prototypes/_NF/Recipes/Lathes/clothing-eva.yml`](../../../Resources/Prototypes/_NF/Recipes/Lathes/clothing-eva.yml): These recipes are depreciated
 - [`Resources/Prototypes/_NF/Roles/Jobs/Frontier/security_guard.yml`](../../../Resources/Prototypes/_NF/Roles/Jobs/Frontier/security_guard.yml): free Lightning or Hornet at spawn
+- [`Resources/Prototypes/Entities/Clothing/Head/hardsuit-helmets.yml`](../../../Resources/Prototypes/Entities/Clothing/Head/hardsuit-helmets.yml)
+  - Judge suit reflavoring.
+  - Judge suit reflavoring. From Monolith upstream.
+- [`Resources/Prototypes/Entities/Clothing/OuterClothing/hardsuits.yml`](../../../Resources/Prototypes/Entities/Clothing/OuterClothing/hardsuits.yml)
+  - Judge suit reflavoring. From Monolith upstream.
+  - Judge suit reflavoring.
+  - Can't lockbox Warden suit.
+  - Can't lockbox Overseer suit.
 - [`Resources/Prototypes/Loadouts/Jobs/Security/head_of_security.yml`](../../../Resources/Prototypes/Loadouts/Jobs/Security/head_of_security.yml): the HoS mantle no longer needs the MasterHoS unlock
 - [`Resources/Prototypes/Loadouts/loadout_groups.yml`](../../../Resources/Prototypes/Loadouts/loadout_groups.yml)
   - judges use these groups, so they get the contractor label

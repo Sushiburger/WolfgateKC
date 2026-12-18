@@ -246,7 +246,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase ]
   id: ClothingHeadHelmetHardsuitBrigmedic
-  name: MP-EVA CSW-20 "Enforcer" hardsuit helmet
+  name: MP-EVA CSW-20 "Enforcer" hardsuit helmet # WOLFGATE(Judges): Judge suit reflavoring.
   description: The lightweight helmet of the brigmedic hardsuit. Protects against viruses, and clowns.
   components:
   - type: Sprite
@@ -273,7 +273,7 @@
 - type: entity
   parent: [ ClothingHeadHardsuitBase, ClothingHeadSuitWithLightBase ]
   id: ClothingHeadHelmetHardsuitWarden
-  name: MP-EVA CSW-25 "Adjudicator" hardsuit helmet
+  name: MP-EVA CSW-25 "Adjudicator" hardsuit helmet # WOLFGATE(Judges): Judge suit reflavoring. From Monolith upstream.
   description: A modified riot helmet. Oddly comfortable.
   components:
   - type: Sprite

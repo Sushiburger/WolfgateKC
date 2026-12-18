@@ -311,7 +311,7 @@
   parent: NFBaseHardSuitRecipe
   result: ClothingOuterHardsuitPrivateSecurity
 
-# WOLFGATE(Judges): These recipes are depreciated
+# WOLFGATE(Judges) START: These recipes are depreciated
 # - type: latheRecipe
 #   id: ClothingOuterHardsuitBrigmedic
 #   parent: NFBaseHardSuitRecipe
@@ -385,7 +385,7 @@
     Gold: 2000
 
 # Better security hardsuits (T3 Research)
-# WOLFGATE(Judges): These recipes are depreciated
+# WOLFGATE(Judges) START: These recipes are depreciated
 # - type: latheRecipe
 #   id: ClothingOuterHardsuitSecurity
 #   parent: NFBaseHardSuitArmoredRecipe
