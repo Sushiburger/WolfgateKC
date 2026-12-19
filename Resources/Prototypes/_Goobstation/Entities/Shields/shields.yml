@@ -51,8 +51,10 @@
       clothingVisuals:
         back:
           - state: equipped-BACKPACK-on
+            shader: unshaded
         suitstorage:
           - state: equipped-SUITSTORAGE-on
+            shader: unshaded
       inhandVisuals:
         left:
           - state: inhand-left-on
