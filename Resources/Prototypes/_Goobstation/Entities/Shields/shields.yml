@@ -98,8 +98,8 @@
     - type: StaticPrice
       price: 350
     - type: Battery
-      maxCharge: 100
-      startingCharge: 100
+      maxCharge: 120
+      startingCharge: 120
     - type: BatterySelfRecharger
       autoRecharge: true
       autoRechargeRate: 3.5
