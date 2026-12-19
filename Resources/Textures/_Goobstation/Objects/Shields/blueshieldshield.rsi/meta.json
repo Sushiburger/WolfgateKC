@@ -28,6 +28,22 @@
     {
         "name": "inhand-right",
         "directions": 4
+    },
+    {
+        "name": "equipped-SUITSTORAGE",
+        "directions": 4
+    },
+    {
+        "name": "equipped-SUITSTORAGE-on",
+        "directions": 4
+    },
+    {
+        "name": "equipped-BACKPACK",
+        "directions": 4
+    },
+    {
+        "name": "equipped-BACKPACK-on",
+        "directions": 4
     }
   ]
 }
