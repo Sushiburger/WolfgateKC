@@ -48,6 +48,11 @@
       delay: 0.5
     - type: ToggleableVisuals # WOLFGATE(Judges): use the registered toggle visuals component
       spriteLayer: shield
+      clothingVisuals:
+        back:
+          - state: equipped-BACKPACK-on
+        suitstorage:
+          - state: equipped-SUITSTORAGE-on
       inhandVisuals:
         left:
           - state: inhand-left-on
