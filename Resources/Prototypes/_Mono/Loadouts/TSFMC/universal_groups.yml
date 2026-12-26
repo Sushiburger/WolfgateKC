@@ -925,14 +925,13 @@
   name: loadout-group-contractor-outerclothing
   minLimit: 1
   loadouts:
-  - TsfmcClothingOuterHardsuitColonel
   # WOLFGATE(RMCClothing) START: RMC-14 military clothing, written by Tools/_WG/RMCClothing/port.py
   - WGRMCLoadoutArmorM3CO
   - WGRMCLoadoutArmorM3Officer
   - WGRMCLoadoutCoatDressGeneral
   # WOLFGATE END
   fallbacks:
-  - TsfmcClothingOuterHardsuitColonel
+  - WGRMCLoadoutCoatDressGeneral # WOLFGATE(Clothing): Colonel now defaults to dress coat, as they spawn with their suit gauranteed.
 
 # armor plates
 - type: loadoutGroup
