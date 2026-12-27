@@ -322,7 +322,6 @@
   - WGRMCLoadoutGogglesBallisticGogglesRcmTint
   - WGRMCLoadoutGogglesSwatgoggles
   # WOLFGATE END
-  - ClothingEyesGlassesSecurityPrescription # WOLFGATE(Clothing): PDV gets prescription glasses as an option.
   fallbacks:
   - PDVClothingEyesHudSecurity
 
