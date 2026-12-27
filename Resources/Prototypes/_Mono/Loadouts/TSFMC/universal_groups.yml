@@ -933,7 +933,7 @@
   - WGRMCLoadoutCoatDressGeneral
   # WOLFGATE END
   fallbacks:
-  - WGRMCLoadoutCoatDressGeneral # WOLFGATE(Clothing): Colonel now defaults to dress coat, as they spawn with their suit gauranteed.
+  - WGRMCLoadoutCoatDressGeneral # WOLFGATE(Clothing): Colonel now defaults to dress coat, as they spawn with their suit guaranteed.
 
 # armor plates
 - type: loadoutGroup

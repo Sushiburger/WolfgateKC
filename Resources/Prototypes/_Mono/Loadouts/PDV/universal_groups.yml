@@ -276,7 +276,7 @@
   - WGRMCLoadoutCoatWindbreakerExpedition
   # WOLFGATE END
   fallbacks:
-  - WGRMCLoadoutArmorUM5 # WOLFGATE(Clothing): Vizier now defaults to armor, as they spawn with their suit gauranteed.
+  - WGRMCLoadoutArmorUM5 # WOLFGATE(Clothing): Vizier now defaults to armor, as they spawn with their suit guaranteed.
 
 - type: loadoutGroup
   id: PDVInfantryOuterClothing
