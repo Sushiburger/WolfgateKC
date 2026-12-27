@@ -370,14 +370,16 @@
   fallbacks:
   - TsfmcHud
 
+# WOLFGATE(Clothing): Colonel gets prescription glasses as an option.
 - type: loadoutGroup
   id: TsfmcGlassesColonel
   name: loadout-group-contractor-glasses
-  hidden: true # No point in showing this, it gets auto-selected.
   loadouts:
   - TsfmcCommanderGlasses
+  - WGLoadoutClothingEyesGlassesTsfmcPrescription
   fallbacks:
   - TsfmcCommanderGlasses
+# WOLFGATE END
 
 - type: loadoutGroup
   id: TsfmcNeck
