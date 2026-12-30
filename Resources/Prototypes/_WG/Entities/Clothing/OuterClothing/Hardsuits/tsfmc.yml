@@ -107,7 +107,8 @@
   id: WGClothingOuterHardsuitM88
   components:
   - type: WGLimbLock # WOLFGATE(ArmorSpecialization): limb lock.
-  - type: WGAblativeCoat
+  - type: WGAblativeCoat # WOLFGATE(ArmorSpecialization): ablative coat. for brute damage.
+    examine: wg-armor-spec-ablative-brute-examine
     damageGroup: Brute
     maxCharge: 100
     charge: 100
