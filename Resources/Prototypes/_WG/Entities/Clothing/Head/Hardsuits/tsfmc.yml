@@ -32,7 +32,7 @@
 #t3 helmets
 
 - type: entity
-  parent: NFClothingHeadHardsuitWithLightBase
+  parent: [ ClothingHeadHardsuitBase, ShowSecurityIcons]
   id: WGClothingHeadHelmetHardsuit56s
   categories: [ HideSpawnMenu ]
   suffix: stealth
@@ -83,7 +83,7 @@
   # WOLFGATE END
 
 - type: entity
-  parent: ClothingHeadHardsuitBase
+  parent: [ NFClothingHeadHardsuitWithLightBase, ShowMedicalIcons, ShowSecurityIcons ]
   id: WGClothingHeadHelmetHardsuitM88
   categories: [ HideSpawnMenu ]
   components:
