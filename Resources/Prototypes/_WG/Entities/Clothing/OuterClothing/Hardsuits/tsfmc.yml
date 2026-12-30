@@ -64,8 +64,6 @@
   parent: [ClothingOuterHardsuitBase, BaseFactionGearTSFT3]
   id: WGClothingOuterHardsuit56s
   suffix: stealth
-  name: NKM Type-56s stealth suit
-  description: Ngwenya-Kimani Microelectronic's Type-56 is a piece of state of the art stealth armor, originally thought for use by members of the International Anti-Poaching Foundation, it gained massive amounts of traction in the private sector until landing in UN military trials and was then tailored for black ops use in the TSFMC shortly before the fall of Earth. It lacks in armor compared to traditional combat suits, though the helmet is equipped with a field stealth generator and a modern thermal vision heads up display. The field needs the helmet to work, and it fades while you're moving.
   components:
   - type: Sprite
     sprite: _WG/Clothing/OuterClothing/Hardsuits/56s.rsi
@@ -107,8 +105,6 @@
 - type: entity
   parent: [ClothingOuterHardsuitBase, BaseFactionGearTSFT3]
   id: WGClothingOuterHardsuitM88
-  name: M88 Mk. 2 hardsuit
-  description: The final modern iteration in the TSFMC armored hardsuits that made it out of TCA's foundries. A limited production, largely due to the speed and expense at which it had to be deployed. Composed of pressurized armor woven from plastitanium composite plates and durathread weave. Intended for front line shock troops and MARSOC operatives. It lacks any of the more user friendly aids of more technologically advanced hardsuits and is extremely heavy, to the detriment of the user's mobility.
   components:
   - type: WGLimbLock # WOLFGATE(ArmorSpecialization): limb lock.
   - type: WGAblativeCoat
