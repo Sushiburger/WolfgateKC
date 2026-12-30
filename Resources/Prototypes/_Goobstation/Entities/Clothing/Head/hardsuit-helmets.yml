@@ -75,15 +75,14 @@
   - type: WGStealthToggle
   - type: NightVision # Gen 4 quadtube
     relayOverlay: true
-    goggleEffect: true
+    goggleEffect: false # WOLFGATE(Stealth): Improving stealthsuit nightvision.
     action: ActionToggleNightVision
     viewCircleRadius: 400
     viewCircleCount: 4
     viewCircleSpacing: 260
     phosphorColor: "#41D7D9"
     lightingColor: "#FFFFFF32"
-  - type: ThermalVision
-    pulseTime: 1
+  - type: ThermalVision # WOLFGATE(Stealth): Giving stealthsuit true therms
     isEquipment: true
-    toggleAction: PulseThermalVision
+    lightRadius: 15
 
