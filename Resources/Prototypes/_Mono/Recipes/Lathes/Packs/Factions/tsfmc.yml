@@ -5,6 +5,8 @@
   - ClothingOuterHardsuitM82bTsf
   - ClothingOuterHardsuitM86Tsf
   - WGClothingOuterHardsuitM91uFlightsuitTsf # WOLFGATE(ArmorBalance): Added recipe for the TSFMC flightsuit, to mirror the PDV cv53. This is not craftable by default, but can be added to a lathe via research.
+  - WGClothingOuterHardsuitM88Tsf # WOLFGATE(ArmorBalance): Added recipe for the TSFMC t3 jugsuit, to mirror the PDV jugsuit. This is not craftable by default, but can be added to a lathe via research.
+  - WGClothingOuterHardsuit56sTsf  # WOLFGATE(ArmorBalance): Added recipe for the TSFMC t3 stealth suit, to mirror the PDV stealth suit. This is not craftable by default, but can be added to a lathe via research.
   - ClothingOuterHardsuitM92XTsf
   - ClothingEyesNightVisionGoggles
 # - ClothingUniformTsfmcMoppTsf
