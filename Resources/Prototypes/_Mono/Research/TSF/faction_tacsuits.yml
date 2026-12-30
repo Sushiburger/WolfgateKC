@@ -36,7 +36,7 @@
   cost: 85000
   recipeUnlocks:
   - ClothingOuterHardsuitM92XTsf
-  - WGClothingOuterHardsuitM88Tsf # WOLFGATE(ArmorBalance): Added recipe for the TSFMC t3 jugsuit, to mirror the PDV jugsuit. This is not craftable by default, but can be added to a lathe via research.
+  - WGClothingOuterHardsuitM88Tsf # WOLFGATE(ArmorBalance): Added recipe for the TSFMC t3 heavy armor suit, to mirror the PDV jugsuit. This is not craftable by default, but can be added to a lathe via research.
   - WGClothingOuterHardsuit56sTsf  # WOLFGATE(ArmorBalance): Added recipe for the TSFMC t3 stealth suit, to mirror the PDV stealth suit. This is not craftable by default, but can be added to a lathe via research.
   technologyPrerequisites:
   - TsfmcAdvancedEquipment
