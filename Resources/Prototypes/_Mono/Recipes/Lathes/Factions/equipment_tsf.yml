@@ -50,3 +50,17 @@
   id: ClothingOuterHardsuitM92XTsf
   parent: MonoHardsuitT3TsfRecipe
   result: ClothingOuterHardsuitNfsdExperimental
+
+#WOLFGATE(ArmorBalance) START: Added recipes for the TSFMC t3 suits, to mirror the PDV stealth suit and jugsuit. These are not craftable by default, but can be added to a lathe via research.
+
+- type: latheRecipe
+  id: WGClothingOuterHardsuitM88Tsf
+  parent: MonoHardsuitT3TsfRecipe
+  result: WGClothingOuterHardsuitM88
+
+- type: latheRecipe
+  id: WGClothingOuterHardsuit56sTsf
+  parent: MonoHardsuitT3TsfRecipe
+  result: WGClothingOuterHardsuit56s
+
+#WOLFGATE END
