@@ -1,0 +1,27 @@
+- type: entity
+  parent: [ BaseWeaponShotgun, BaseGunWieldable ]
+  id: WGWeaponShotgunRaider
+  name: TCA Type-23 TSFN 'Raider' CAWS (4 gauge)
+  description: The Type-23 Close Assault Weapons System is a compact semi-automatic dual-tube bullpup shotgun chambered in 4 gauge, designed by Xinjiang Armories at the request of the United Nations Naval Command. Its size and configuration are optimised for ship boarding combat, both against barricades and personnel. If you need more than eight shots, you're in trouble.
+  components:
+  - type: Item
+    size: Large
+    sprite: _WG/Weapons/Guns/Shotguns/raider.rsi
+  - type: Sprite
+    sprite: _WG/Weapons/Guns/Shotguns/raider.rsi
+  - type: Clothing
+    sprite: _WG/Weapons/Guns/Shotguns/raider.rsi
+  - type: GunRequiresWield
+  - type: Gun
+    soundGunshot:
+      path: /Audio/_Mono/Weapons/Guns/SmallArms/Gunshots/bigshotgun_fire.ogg
+    #fireRate: 1 # Goobstation
+  - type: BallisticAmmoProvider
+    autoCycle: true
+    whitelist:
+      tags:
+      - ShellShotgun23x75mmBuckshot
+    capacity: 8
+    proto: ShellShotgun23x75mmBuckshot
+    soundInsert:
+      path: /Audio/Weapons/Guns/MagIn/shotgun_insert.ogg
