@@ -15,7 +15,7 @@
   - type: Gun
     soundGunshot:
       path: /Audio/_Mono/Weapons/Guns/SmallArms/Gunshots/bigshotgun_fire.ogg
-    #fireRate: 1 # Goobstation
+    fireRate: 1
   - type: BallisticAmmoProvider
     autoCycle: true
     whitelist:
